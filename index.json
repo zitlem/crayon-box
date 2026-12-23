@@ -1,104 +1,229 @@
 {
+ "format": 1,
  "packs": [
   {
-   "category": "animals",
-   "version": "a301063ffb5c201a",
-   "bytes": 19320383
-  },
-  {
-   "category": "bible",
-   "version": "04f0dda427320070",
-   "bytes": 2008656
-  },
-  {
-   "category": "church",
-   "version": "dddc32a52ca4a652",
-   "bytes": 2957971
-  },
-  {
-   "category": "construction",
-   "version": "5617ba9fd3ae78cd",
-   "bytes": 2669619
-  },
-  {
-   "category": "fantasy",
-   "version": "70658e75219f5360",
-   "bytes": 3688537
-  },
-  {
-   "category": "food",
-   "version": "45a3ae8f72509d33",
-   "bytes": 2390277
-  },
-  {
-   "category": "frames",
-   "version": "3fdbd5857ca5d1b0",
-   "bytes": 1046906
-  },
-  {
-   "category": "holidays",
-   "version": "0f404c46bf1f1c37",
-   "bytes": 3799460
-  },
-  {
-   "category": "letters",
-   "version": "7b83d701d70a52f3",
-   "bytes": 632232
-  },
-  {
-   "category": "music",
-   "version": "c7cb7687ae9ea2b6",
-   "bytes": 1195311
-  },
-  {
-   "category": "nature",
-   "version": "ed041469068dce39",
-   "bytes": 7804635
-  },
-  {
    "category": "people",
+   "name": {
+    "en": "People",
+    "ru": "Люди",
+    "es": "Personas"
+   },
+   "kind": "clipart",
    "version": "f7b30f894e1a310a",
    "bytes": 3238519
   },
   {
-   "category": "scenes",
-   "version": "ed9bc602ba72d3c7",
-   "bytes": 2353904
+   "category": "work",
+   "name": {
+    "en": "People at work",
+    "ru": "Профессии",
+    "es": "Oficios"
+   },
+   "kind": "clipart",
+   "version": "338ecee871341628",
+   "bytes": 1708762
   },
   {
-   "category": "school",
-   "version": "4133adb8aef3d9af",
-   "bytes": 1085335
+   "category": "animals",
+   "name": {
+    "en": "Animals",
+    "ru": "Животные",
+    "es": "Animales"
+   },
+   "kind": "clipart",
+   "version": "a301063ffb5c201a",
+   "bytes": 19320383
+  },
+  {
+   "category": "fantasy",
+   "name": {
+    "en": "Dinosaurs and fantasy",
+    "ru": "Динозавры и сказочные",
+    "es": "Dinosaurios y fantasía"
+   },
+   "kind": "clipart",
+   "version": "70658e75219f5360",
+   "bytes": 3688537
+  },
+  {
+   "category": "nature",
+   "name": {
+    "en": "Nature",
+    "ru": "Природа",
+    "es": "Naturaleza"
+   },
+   "kind": "clipart",
+   "version": "ed041469068dce39",
+   "bytes": 7804635
   },
   {
    "category": "seasons",
+   "name": {
+    "en": "Seasons and weather",
+    "ru": "Времена года и погода",
+    "es": "Estaciones y clima"
+   },
+   "kind": "clipart",
    "version": "bbabac705f6d1906",
    "bytes": 3175285
   },
   {
-   "category": "shapes",
-   "version": "0c2de5bcee2bc9e9",
-   "bytes": 131330
+   "category": "food",
+   "name": {
+    "en": "Food and home",
+    "ru": "Еда и дом",
+    "es": "Comida y hogar"
+   },
+   "kind": "clipart",
+   "version": "45a3ae8f72509d33",
+   "bytes": 2390277
+  },
+  {
+   "category": "school",
+   "name": {
+    "en": "School",
+    "ru": "Школа",
+    "es": "Escuela"
+   },
+   "kind": "clipart",
+   "version": "4133adb8aef3d9af",
+   "bytes": 1085335
   },
   {
    "category": "sports",
+   "name": {
+    "en": "Sports and hobbies",
+    "ru": "Спорт и увлечения",
+    "es": "Deportes y aficiones"
+   },
+   "kind": "clipart",
    "version": "caad9eba330e12ba",
    "bytes": 1435753
   },
   {
-   "category": "storybook",
-   "version": "31261d47a777c951",
-   "bytes": 1483768
+   "category": "music",
+   "name": {
+    "en": "Music",
+    "ru": "Музыка",
+    "es": "Música"
+   },
+   "kind": "clipart",
+   "version": "c7cb7687ae9ea2b6",
+   "bytes": 1195311
   },
   {
    "category": "vehicles",
+   "name": {
+    "en": "Vehicles",
+    "ru": "Транспорт",
+    "es": "Vehículos"
+   },
+   "turned": true,
+   "kind": "clipart",
    "version": "5c66d1e569705df9",
    "bytes": 2068392
   },
   {
-   "category": "work",
-   "version": "338ecee871341628",
-   "bytes": 1708762
+   "category": "construction",
+   "name": {
+    "en": "Construction",
+    "ru": "Стройка",
+    "es": "Construcción"
+   },
+   "turned": true,
+   "kind": "clipart",
+   "version": "5617ba9fd3ae78cd",
+   "bytes": 2669619
+  },
+  {
+   "category": "holidays",
+   "name": {
+    "en": "Holidays",
+    "ru": "Праздники",
+    "es": "Fiestas"
+   },
+   "kind": "clipart",
+   "version": "0f404c46bf1f1c37",
+   "bytes": 3799460
+  },
+  {
+   "category": "church",
+   "name": {
+    "en": "Church",
+    "ru": "Церковь",
+    "es": "Iglesia"
+   },
+   "kind": "clipart",
+   "version": "dddc32a52ca4a652",
+   "bytes": 2957971
+  },
+  {
+   "category": "bible",
+   "name": {
+    "en": "Bible stories",
+    "ru": "Библейские истории",
+    "es": "Historias bíblicas"
+   },
+   "kind": "clipart",
+   "version": "04f0dda427320070",
+   "bytes": 2008656
+  },
+  {
+   "category": "storybook",
+   "name": {
+    "en": "Storybook",
+    "ru": "Сказки",
+    "es": "Cuentos"
+   },
+   "kind": "clipart",
+   "version": "31261d47a777c951",
+   "bytes": 1483768
+  },
+  {
+   "category": "letters",
+   "name": {
+    "en": "Letters and numbers",
+    "ru": "Буквы и цифры",
+    "es": "Letras y números"
+   },
+   "kind": "clipart",
+   "version": "7b83d701d70a52f3",
+   "bytes": 632232
+  },
+  {
+   "category": "shapes",
+   "name": {
+    "en": "Bubbles and shapes",
+    "ru": "Облачка и фигуры",
+    "es": "Globos y formas"
+   },
+   "kind": "clipart",
+   "version": "0c2de5bcee2bc9e9",
+   "bytes": 131330
+  },
+  {
+   "category": "frames",
+   "name": {
+    "en": "Frames",
+    "ru": "Рамки",
+    "es": "Marcos"
+   },
+   "kind": "clipart",
+   "version": "3fdbd5857ca5d1b0",
+   "bytes": 1046906
+  },
+  {
+   "category": "scenes",
+   "name": {
+    "en": "Scenes",
+    "ru": "Сцены",
+    "es": "Escenas"
+   },
+   "scene": true,
+   "kind": "clipart",
+   "version": "ed9bc602ba72d3c7",
+   "bytes": 2353904
   }
- ]
+ ],
+ "extras": []
 }
