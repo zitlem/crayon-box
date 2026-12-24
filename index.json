@@ -2,6 +2,17 @@
  "format": 1,
  "packs": [
   {
+   "category": "emojis",
+   "name": {
+    "en": "Emojis",
+    "ru": "Эмодзи",
+    "es": "Emojis"
+   },
+   "kind": "clipart",
+   "version": "71fb4ceda63984dd",
+   "bytes": 499746
+  },
+  {
    "category": "people",
    "name": {
     "en": "People",
@@ -11,6 +22,28 @@
    "kind": "clipart",
    "version": "f7b30f894e1a310a",
    "bytes": 3238519
+  },
+  {
+   "category": "baby",
+   "name": {
+    "en": "Baby",
+    "ru": "Малыши",
+    "es": "Bebés"
+   },
+   "kind": "clipart",
+   "version": "bc942ebc9023d0bc",
+   "bytes": 1983827
+  },
+  {
+   "category": "feelings",
+   "name": {
+    "en": "Feelings",
+    "ru": "Чувства",
+    "es": "Emociones"
+   },
+   "kind": "clipart",
+   "version": "6e17ad424d80aa1d",
+   "bytes": 1370453
   },
   {
    "category": "work",
@@ -35,6 +68,28 @@
    "bytes": 19320383
   },
   {
+   "category": "insects",
+   "name": {
+    "en": "Garden creatures",
+    "ru": "Букашки и зверьки",
+    "es": "Bichos del jardín"
+   },
+   "kind": "clipart",
+   "version": "0897811074c556eb",
+   "bytes": 2497516
+  },
+  {
+   "category": "sea",
+   "name": {
+    "en": "Sea life",
+    "ru": "Морские обитатели",
+    "es": "Vida marina"
+   },
+   "kind": "clipart",
+   "version": "a040cfaf3c2061e9",
+   "bytes": 1918968
+  },
+  {
    "category": "fantasy",
    "name": {
     "en": "Dinosaurs and fantasy",
@@ -44,6 +99,17 @@
    "kind": "clipart",
    "version": "70658e75219f5360",
    "bytes": 3688537
+  },
+  {
+   "category": "space",
+   "name": {
+    "en": "Space",
+    "ru": "Космос",
+    "es": "Espacio"
+   },
+   "kind": "clipart",
+   "version": "d9a21df53cc671c2",
+   "bytes": 1774023
   },
   {
    "category": "nature",
@@ -79,6 +145,17 @@
    "bytes": 2390277
   },
   {
+   "category": "meals",
+   "name": {
+    "en": "Meals",
+    "ru": "Еда на столе",
+    "es": "Comidas"
+   },
+   "kind": "clipart",
+   "version": "0fe87a0f1c266e31",
+   "bytes": 2014845
+  },
+  {
    "category": "school",
    "name": {
     "en": "School",
@@ -99,6 +176,17 @@
    "kind": "clipart",
    "version": "caad9eba330e12ba",
    "bytes": 1435753
+  },
+  {
+   "category": "health",
+   "name": {
+    "en": "Health",
+    "ru": "Здоровье",
+    "es": "Salud"
+   },
+   "kind": "clipart",
+   "version": "cfb4d3a01b44c47f",
+   "bytes": 1463667
   },
   {
    "category": "music",
@@ -124,6 +212,17 @@
    "bytes": 2068392
   },
   {
+   "category": "travel",
+   "name": {
+    "en": "Travel and flags",
+    "ru": "Путешествия и флаги",
+    "es": "Viajes y banderas"
+   },
+   "kind": "clipart",
+   "version": "e834e35d62cf29e5",
+   "bytes": 1711085
+  },
+  {
    "category": "construction",
    "name": {
     "en": "Construction",
@@ -145,6 +244,28 @@
    "kind": "clipart",
    "version": "0f404c46bf1f1c37",
    "bytes": 3799460
+  },
+  {
+   "category": "slavic",
+   "name": {
+    "en": "Russian and Slavic",
+    "ru": "Русское и славянское",
+    "es": "Ruso y eslavo"
+   },
+   "kind": "clipart",
+   "version": "39186087f0d3a436",
+   "bytes": 3468479
+  },
+  {
+   "category": "wedding",
+   "name": {
+    "en": "Weddings",
+    "ru": "Свадьба",
+    "es": "Bodas"
+   },
+   "kind": "clipart",
+   "version": "243d2cb4b6196da2",
+   "bytes": 2975048
   },
   {
    "category": "church",
@@ -221,9 +342,22 @@
    },
    "scene": true,
    "kind": "clipart",
-   "version": "ed9bc602ba72d3c7",
-   "bytes": 2353904
+   "version": "0585d0a1f2e36d80",
+   "bytes": 4588917
   }
  ],
- "extras": []
+ "extras": [
+  {
+   "category": "textures",
+   "name": {
+    "en": "Textures",
+    "ru": "Текстуры",
+    "es": "Texturas"
+   },
+   "kind": "texture",
+   "scene": true,
+   "version": "0a0b17dbce3037f2",
+   "bytes": 2020946
+  }
+ ]
 }
