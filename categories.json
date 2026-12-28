@@ -30,5 +30,22 @@
  {"category": "shapes", "name": {"en": "Bubbles and shapes", "ru": "Облачка и фигуры", "es": "Globos y formas"}},
  {"category": "frames", "name": {"en": "Frames", "ru": "Рамки", "es": "Marcos"}},
  {"category": "scenes", "name": {"en": "Scenes", "ru": "Сцены", "es": "Escenas"}, "scene": true},
- {"category": "textures", "name": {"en": "Textures", "ru": "Текстуры", "es": "Texturas"}, "kind": "texture", "scene": true}
+ {"category": "textures", "name": {"en": "Textures", "ru": "Текстуры", "es": "Texturas"}, "kind": "texture", "scene": true},
+ {"category": "coloring_animals", "name": {"en": "Colouring: animals", "ru": "Раскраски: животные", "es": "Para colorear: animales"}, "coloring": true},
+ {"category": "coloring_bible", "name": {"en": "Colouring: Bible", "ru": "Раскраски: Библия", "es": "Para colorear: Biblia"}, "coloring": true},
+ {"category": "coloring_church", "name": {"en": "Colouring: church", "ru": "Раскраски: церковь", "es": "Para colorear: iglesia"}, "coloring": true},
+ {"category": "coloring_holidays", "name": {"en": "Colouring: holidays", "ru": "Раскраски: праздники", "es": "Para colorear: fiestas"}, "coloring": true},
+ {"category": "coloring_seasons", "name": {"en": "Colouring: seasons", "ru": "Раскраски: времена года", "es": "Para colorear: estaciones"}, "coloring": true},
+ {"category": "coloring_vehicles", "name": {"en": "Colouring: vehicles", "ru": "Раскраски: транспорт", "es": "Para colorear: vehículos"}, "coloring": true},
+ {"category": "coloring_people", "name": {"en": "Colouring: people", "ru": "Раскраски: люди", "es": "Para colorear: personas"}, "coloring": true},
+ {"category": "coloring_pages", "name": {"en": "Colouring: full pages", "ru": "Раскраски: целые страницы", "es": "Para colorear: páginas completas"}, "coloring": true},
+ {"category": "coloring_food", "name": {"en": "Colouring: food", "ru": "Раскраски: еда", "es": "Para colorear: comida"}, "coloring": true},
+ {"category": "coloring_school", "name": {"en": "Colouring: school", "ru": "Раскраски: школа", "es": "Para colorear: escuela"}, "coloring": true},
+ {"category": "coloring_sea", "name": {"en": "Colouring: sea life", "ru": "Раскраски: морские обитатели", "es": "Para colorear: vida marina"}, "coloring": true},
+ {"category": "coloring_garden", "name": {"en": "Colouring: garden", "ru": "Раскраски: сад", "es": "Para colorear: jardín"}, "coloring": true},
+ {"category": "coloring_sports", "name": {"en": "Colouring: sports and music", "ru": "Раскраски: спорт и музыка", "es": "Para colorear: deportes y música"}, "coloring": true},
+ {"category": "coloring_letters", "name": {"en": "Colouring: letters and numbers", "ru": "Раскраски: буквы и цифры", "es": "Para colorear: letras y números"}, "coloring": true},
+ {"category": "coloring_space", "name": {"en": "Colouring: space", "ru": "Раскраски: космос", "es": "Para colorear: espacio"}, "coloring": true},
+ {"category": "coloring_fantasy", "name": {"en": "Colouring: dinosaurs and fantasy", "ru": "Раскраски: динозавры и сказочные", "es": "Para colorear: dinosaurios y fantasía"}, "coloring": true},
+ {"category": "coloring_construction", "name": {"en": "Colouring: construction", "ru": "Раскраски: стройка", "es": "Para colorear: construcción"}, "coloring": true}
 ]
