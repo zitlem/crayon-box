@@ -279,6 +279,17 @@
    "bytes": 3439699
   },
   {
+   "category": "church_events",
+   "name": {
+    "en": "Church events",
+    "ru": "События в церкви",
+    "es": "Eventos de la iglesia"
+   },
+   "kind": "clipart",
+   "version": "eaae7631c7874985",
+   "bytes": 4300303
+  },
+  {
    "category": "bible",
    "name": {
     "en": "Bible stories",
@@ -286,8 +297,8 @@
     "es": "Historias bíblicas"
    },
    "kind": "clipart",
-   "version": "4136ae9d8be3b956",
-   "bytes": 6870809
+   "version": "e7613a6de6567976",
+   "bytes": 13072940
   },
   {
    "category": "storybook",
@@ -346,162 +357,6 @@
    "bytes": 4588917
   },
   {
-   "category": "coloring_animals",
-   "name": {
-    "en": "Colouring: animals",
-    "ru": "Раскраски: животные",
-    "es": "Para colorear: animales"
-   },
-   "coloring": true,
-   "kind": "clipart",
-   "version": "a224d22dd0c35990",
-   "bytes": 69109
-  },
-  {
-   "category": "coloring_bible",
-   "name": {
-    "en": "Colouring: Bible",
-    "ru": "Раскраски: Библия",
-    "es": "Para colorear: Biblia"
-   },
-   "coloring": true,
-   "kind": "clipart",
-   "version": "60c0c0b05fa271bb",
-   "bytes": 73847
-  },
-  {
-   "category": "coloring_church",
-   "name": {
-    "en": "Colouring: church",
-    "ru": "Раскраски: церковь",
-    "es": "Para colorear: iglesia"
-   },
-   "coloring": true,
-   "kind": "clipart",
-   "version": "957c6317cff2f05e",
-   "bytes": 15766
-  },
-  {
-   "category": "coloring_holidays",
-   "name": {
-    "en": "Colouring: holidays",
-    "ru": "Раскраски: праздники",
-    "es": "Para colorear: fiestas"
-   },
-   "coloring": true,
-   "kind": "clipart",
-   "version": "fe7a7d2464484b2f",
-   "bytes": 21939
-  },
-  {
-   "category": "coloring_seasons",
-   "name": {
-    "en": "Colouring: seasons",
-    "ru": "Раскраски: времена года",
-    "es": "Para colorear: estaciones"
-   },
-   "coloring": true,
-   "kind": "clipart",
-   "version": "cb30bb906277d8aa",
-   "bytes": 19708
-  },
-  {
-   "category": "coloring_vehicles",
-   "name": {
-    "en": "Colouring: vehicles",
-    "ru": "Раскраски: транспорт",
-    "es": "Para colorear: vehículos"
-   },
-   "coloring": true,
-   "kind": "clipart",
-   "version": "c65deb114c52027a",
-   "bytes": 26794
-  },
-  {
-   "category": "coloring_people",
-   "name": {
-    "en": "Colouring: people",
-    "ru": "Раскраски: люди",
-    "es": "Para colorear: personas"
-   },
-   "coloring": true,
-   "kind": "clipart",
-   "version": "d882905836130007",
-   "bytes": 111380
-  },
-  {
-   "category": "coloring_pages",
-   "name": {
-    "en": "Colouring: full pages",
-    "ru": "Раскраски: целые страницы",
-    "es": "Para colorear: páginas completas"
-   },
-   "coloring": true,
-   "kind": "clipart",
-   "version": "47fa2e4eae0a490e",
-   "bytes": 226684
-  },
-  {
-   "category": "coloring_food",
-   "name": {
-    "en": "Colouring: food",
-    "ru": "Раскраски: еда",
-    "es": "Para colorear: comida"
-   },
-   "coloring": true,
-   "kind": "clipart",
-   "version": "a9304b4f052e13c8",
-   "bytes": 16088
-  },
-  {
-   "category": "coloring_school",
-   "name": {
-    "en": "Colouring: school",
-    "ru": "Раскраски: школа",
-    "es": "Para colorear: escuela"
-   },
-   "coloring": true,
-   "kind": "clipart",
-   "version": "d31825178f46b13c",
-   "bytes": 15534
-  },
-  {
-   "category": "coloring_sea",
-   "name": {
-    "en": "Colouring: sea life",
-    "ru": "Раскраски: морские обитатели",
-    "es": "Para colorear: vida marina"
-   },
-   "coloring": true,
-   "kind": "clipart",
-   "version": "8c02033c3bb8d8a0",
-   "bytes": 12743
-  },
-  {
-   "category": "coloring_garden",
-   "name": {
-    "en": "Colouring: garden",
-    "ru": "Раскраски: сад",
-    "es": "Para colorear: jardín"
-   },
-   "coloring": true,
-   "kind": "clipart",
-   "version": "eb987e9dd8b275bd",
-   "bytes": 21399
-  },
-  {
-   "category": "coloring_sports",
-   "name": {
-    "en": "Colouring: sports and music",
-    "ru": "Раскраски: спорт и музыка",
-    "es": "Para colorear: deportes y música"
-   },
-   "coloring": true,
-   "kind": "clipart",
-   "version": "c760f0ea6ab1426f",
-   "bytes": 10818
-  },
-  {
    "category": "coloring_letters",
    "name": {
     "en": "Colouring: letters and numbers",
@@ -514,16 +369,100 @@
    "bytes": 91759
   },
   {
-   "category": "coloring_space",
+   "category": "coloring_emojis",
    "name": {
-    "en": "Colouring: space",
-    "ru": "Раскраски: космос",
-    "es": "Para colorear: espacio"
+    "en": "Colouring: emojis",
+    "ru": "Раскраски: эмодзи",
+    "es": "Para colorear: emojis"
    },
    "coloring": true,
    "kind": "clipart",
-   "version": "99e86bd7278b7573",
-   "bytes": 11520
+   "version": "fa7e79945b64bdc6",
+   "bytes": 1990170
+  },
+  {
+   "category": "coloring_people",
+   "name": {
+    "en": "Colouring: people",
+    "ru": "Раскраски: люди",
+    "es": "Para colorear: personas"
+   },
+   "coloring": true,
+   "kind": "clipart",
+   "version": "a0050a8cc783db1d",
+   "bytes": 1358653
+  },
+  {
+   "category": "coloring_baby",
+   "name": {
+    "en": "Colouring: baby",
+    "ru": "Раскраски: малыши",
+    "es": "Para colorear: bebés"
+   },
+   "coloring": true,
+   "kind": "clipart",
+   "version": "42ed5757e5ce88e6",
+   "bytes": 978150
+  },
+  {
+   "category": "coloring_feelings",
+   "name": {
+    "en": "Colouring: feelings",
+    "ru": "Раскраски: чувства",
+    "es": "Para colorear: emociones"
+   },
+   "coloring": true,
+   "kind": "clipart",
+   "version": "e9236c0d9a608028",
+   "bytes": 826105
+  },
+  {
+   "category": "coloring_work",
+   "name": {
+    "en": "Colouring: people at work",
+    "ru": "Раскраски: профессии",
+    "es": "Para colorear: oficios"
+   },
+   "coloring": true,
+   "kind": "clipart",
+   "version": "9c1ae0535841ad3d",
+   "bytes": 772365
+  },
+  {
+   "category": "coloring_animals",
+   "name": {
+    "en": "Colouring: animals",
+    "ru": "Раскраски: животные",
+    "es": "Para colorear: animales"
+   },
+   "coloring": true,
+   "kind": "clipart",
+   "version": "8248be2797652fcc",
+   "bytes": 1844697
+  },
+  {
+   "category": "coloring_insects",
+   "name": {
+    "en": "Colouring: garden creatures",
+    "ru": "Раскраски: букашки и зверьки",
+    "es": "Para colorear: bichos del jardín"
+   },
+   "coloring": true,
+   "kind": "clipart",
+   "version": "a3392701926a3018",
+   "bytes": 1060540
+  },
+  {
+   "category": "coloring_sea",
+   "name": {
+    "en": "Colouring: sea life",
+    "ru": "Раскраски: морские обитатели",
+    "es": "Para colorear: vida marina"
+   },
+   "coloring": true,
+   "kind": "clipart",
+   "version": "fc2be1578c095b55",
+   "bytes": 1027426
   },
   {
    "category": "coloring_fantasy",
@@ -534,8 +473,140 @@
    },
    "coloring": true,
    "kind": "clipart",
-   "version": "445e455dcaf691c5",
-   "bytes": 20436
+   "version": "abb55d1d43d9fd3e",
+   "bytes": 1395472
+  },
+  {
+   "category": "coloring_space",
+   "name": {
+    "en": "Colouring: space",
+    "ru": "Раскраски: космос",
+    "es": "Para colorear: espacio"
+   },
+   "coloring": true,
+   "kind": "clipart",
+   "version": "a2373dfdf11cdd50",
+   "bytes": 410944
+  },
+  {
+   "category": "coloring_nature",
+   "name": {
+    "en": "Colouring: nature",
+    "ru": "Раскраски: природа",
+    "es": "Para colorear: naturaleza"
+   },
+   "coloring": true,
+   "kind": "clipart",
+   "version": "9418985c9963a219",
+   "bytes": 2007280
+  },
+  {
+   "category": "coloring_seasons",
+   "name": {
+    "en": "Colouring: seasons and weather",
+    "ru": "Раскраски: времена года и погода",
+    "es": "Para colorear: estaciones y clima"
+   },
+   "coloring": true,
+   "kind": "clipart",
+   "version": "a296ca9b5a1c4bd6",
+   "bytes": 1537325
+  },
+  {
+   "category": "coloring_food",
+   "name": {
+    "en": "Colouring: food and home",
+    "ru": "Раскраски: еда и дом",
+    "es": "Para colorear: comida y hogar"
+   },
+   "coloring": true,
+   "kind": "clipart",
+   "version": "af617c7ddde098b5",
+   "bytes": 807539
+  },
+  {
+   "category": "coloring_meals",
+   "name": {
+    "en": "Colouring: meals",
+    "ru": "Раскраски: еда на столе",
+    "es": "Para colorear: comidas"
+   },
+   "coloring": true,
+   "kind": "clipart",
+   "version": "b638f56d337bdf55",
+   "bytes": 703829
+  },
+  {
+   "category": "coloring_school",
+   "name": {
+    "en": "Colouring: school",
+    "ru": "Раскраски: школа",
+    "es": "Para colorear: escuela"
+   },
+   "coloring": true,
+   "kind": "clipart",
+   "version": "21e22202e77c2c16",
+   "bytes": 385904
+  },
+  {
+   "category": "coloring_sports",
+   "name": {
+    "en": "Colouring: sports and hobbies",
+    "ru": "Раскраски: спорт и увлечения",
+    "es": "Para colorear: deportes y aficiones"
+   },
+   "coloring": true,
+   "kind": "clipart",
+   "version": "826b24a70a1a97f4",
+   "bytes": 613502
+  },
+  {
+   "category": "coloring_health",
+   "name": {
+    "en": "Colouring: health",
+    "ru": "Раскраски: здоровье",
+    "es": "Para colorear: salud"
+   },
+   "coloring": true,
+   "kind": "clipart",
+   "version": "a0d8fd610dee079c",
+   "bytes": 480405
+  },
+  {
+   "category": "coloring_music",
+   "name": {
+    "en": "Colouring: music",
+    "ru": "Раскраски: музыка",
+    "es": "Para colorear: música"
+   },
+   "coloring": true,
+   "kind": "clipart",
+   "version": "1013567fa55d11da",
+   "bytes": 1035531
+  },
+  {
+   "category": "coloring_vehicles",
+   "name": {
+    "en": "Colouring: vehicles",
+    "ru": "Раскраски: транспорт",
+    "es": "Para colorear: vehículos"
+   },
+   "coloring": true,
+   "kind": "clipart",
+   "version": "63726631e7d324a8",
+   "bytes": 1346972
+  },
+  {
+   "category": "coloring_travel",
+   "name": {
+    "en": "Colouring: travel and flags",
+    "ru": "Раскраски: путешествия и флаги",
+    "es": "Para colorear: viajes y banderas"
+   },
+   "coloring": true,
+   "kind": "clipart",
+   "version": "528c86b8d941e125",
+   "bytes": 572540
   },
   {
    "category": "coloring_construction",
@@ -546,8 +617,140 @@
    },
    "coloring": true,
    "kind": "clipart",
-   "version": "89c5b72698fe6291",
-   "bytes": 10465
+   "version": "b3b076c379ad5450",
+   "bytes": 1470249
+  },
+  {
+   "category": "coloring_holidays",
+   "name": {
+    "en": "Colouring: holidays",
+    "ru": "Раскраски: праздники",
+    "es": "Para colorear: fiestas"
+   },
+   "coloring": true,
+   "kind": "clipart",
+   "version": "955e5803a4eef88f",
+   "bytes": 1106299
+  },
+  {
+   "category": "coloring_slavic",
+   "name": {
+    "en": "Colouring: russian and Slavic",
+    "ru": "Раскраски: русское и славянское",
+    "es": "Para colorear: ruso y eslavo"
+   },
+   "coloring": true,
+   "kind": "clipart",
+   "version": "107e03d4b3912769",
+   "bytes": 811568
+  },
+  {
+   "category": "coloring_wedding",
+   "name": {
+    "en": "Colouring: weddings",
+    "ru": "Раскраски: свадьба",
+    "es": "Para colorear: bodas"
+   },
+   "coloring": true,
+   "kind": "clipart",
+   "version": "4168def62f823a4a",
+   "bytes": 958444
+  },
+  {
+   "category": "coloring_church",
+   "name": {
+    "en": "Colouring: church",
+    "ru": "Раскраски: церковь",
+    "es": "Para colorear: iglesia"
+   },
+   "coloring": true,
+   "kind": "clipart",
+   "version": "ad7efa4fda4e6f9d",
+   "bytes": 933162
+  },
+  {
+   "category": "coloring_bible",
+   "name": {
+    "en": "Colouring: bible stories",
+    "ru": "Раскраски: библейские истории",
+    "es": "Para colorear: historias bíblicas"
+   },
+   "coloring": true,
+   "kind": "clipart",
+   "version": "5722eefe0ddf09bf",
+   "bytes": 3621152
+  },
+  {
+   "category": "coloring_storybook",
+   "name": {
+    "en": "Colouring: storybook",
+    "ru": "Раскраски: сказки",
+    "es": "Para colorear: cuentos"
+   },
+   "coloring": true,
+   "kind": "clipart",
+   "version": "46da7969baa05f50",
+   "bytes": 331262
+  },
+  {
+   "category": "coloring_shapes",
+   "name": {
+    "en": "Colouring: bubbles and shapes",
+    "ru": "Раскраски: облачка и фигуры",
+    "es": "Para colorear: globos y formas"
+   },
+   "coloring": true,
+   "kind": "clipart",
+   "version": "5078a00ff441424d",
+   "bytes": 349252
+  },
+  {
+   "category": "coloring_frames",
+   "name": {
+    "en": "Colouring: frames",
+    "ru": "Раскраски: рамки",
+    "es": "Para colorear: marcos"
+   },
+   "coloring": true,
+   "kind": "clipart",
+   "version": "5aea3fc2b565f753",
+   "bytes": 1287578
+  },
+  {
+   "category": "coloring_scenes",
+   "name": {
+    "en": "Colouring: scenes",
+    "ru": "Раскраски: сцены",
+    "es": "Para colorear: escenas"
+   },
+   "coloring": true,
+   "kind": "clipart",
+   "version": "8cd749128f4557b4",
+   "bytes": 874077
+  },
+  {
+   "category": "coloring_events",
+   "name": {
+    "en": "Colouring: church events",
+    "ru": "Раскраски: события в церкви",
+    "es": "Para colorear: eventos de la iglesia"
+   },
+   "coloring": true,
+   "kind": "clipart",
+   "version": "8b5fd5a969d4f7d5",
+   "bytes": 2016913
+  },
+  {
+   "category": "coloring_activities",
+   "name": {
+    "en": "Colouring: activity pages",
+    "ru": "Раскраски: задания",
+    "es": "Para colorear: actividades"
+   },
+   "coloring": true,
+   "kind": "clipart",
+   "version": "d670f8aafca95deb",
+   "bytes": 2413846
   }
  ],
  "extras": [
